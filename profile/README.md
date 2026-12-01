@@ -1,6 +1,6 @@
 # ChainReactors
 
-## AI-native Cyber
+## AI-Native Cyber Infra
 
 ChainReactors 专注于 **AI × Offensive Security**，用 AI 重构进攻性安全。
 
